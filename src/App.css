@@ -1,0 +1,135 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f0ff;
+    color: #333;
+  }
+ 
+  .header {
+    background: rgb(253, 226, 255);
+    padding: 1rem 1rem;
+   
+  }
+ 
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+ 
+  .nav-list {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+  }
+ 
+  .nav-list li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+   
+  }
+ 
+  .nav-list li a:hover {
+    color: #ff69b4;
+  }
+ 
+ 
+  .logo {
+    height: 40px;
+  }
+ 
+  .mypic {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 2rem;
+    margin-right: 20%;
+ 
+  }
+ 
+  .mypic-text {
+    flex: 1;
+    min-width: 250px;
+    margin-left: 20%;
+  }
+ 
+  .mypic-text h1 {
+    font-size: 3rem;
+    color: black;
+   
+  }
+ 
+  .btn {
+    background: #ff69b4;
+    color: white;
+    padding: 0.7rem 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+ 
+  .btn:hover {
+    background: #d63384;
+  }
+ 
+  .mypic-image {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+  }
+ 
+  .mypic-image img {
+    max-width: 100%;
+    border-radius: 10px;
+  }
+ 
+  section {
+    padding: 2rem;
+  }
+ 
+  h2 {
+    color: #4b0082;
+  }
+ 
+  .project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+  }
+ 
+  .project-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+  }
+ 
+  .project-list li {
+    background: white;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+ 
+  .project-list li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  }
+ 
+  .project-list h3 {
+    margin: 0 0 0.5rem;
+    color: #ffa9d1;
+  }
+ 
+  .project-list p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #555;
+  }
